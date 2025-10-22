@@ -1,4 +1,5 @@
 <?php
+
 /**
  * Bootstraps the theme
  *
@@ -9,15 +10,21 @@ namespace AQUATA_THEME\Inc;
 
 use AQUATA_THEME\Inc\Traits\Singleton;
 
-class AQUATA_THEME {
+class AQUATA_THEME
+{
     use Singleton;
 
-    protected function __construct() {
+    protected function __construct()
+    {
         // load class
-        $this->set_hooks();
+
+        Assets::get_instance();
+        $this->setup_hooks();
     }
 
-    protected function set_hooks() {
+    protected function setup_hooks()
+    {
         // actions and filters
     }
+
 }
