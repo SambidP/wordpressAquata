@@ -6,12 +6,19 @@
  * @package Aquata
  */
 
+use AQUATA_THEME\Inc\AQUATA_THEME;
 
 if ( ! defined( 'AQUATA_DIR_PATH' ) ) {
     define( 'AQUATA_DIR_PATH', untrailingslashit( get_template_directory() ) );
 }
 
 require_once AQUATA_DIR_PATH . '/inc/helpers/autoloader.php';
+
+function aquata_get_theme_instance() {
+    AQUATA_THEME::get_instance();
+}
+
+aquata_get_theme_instance();
 
 function aquata_enqueue_scripts()
 {
