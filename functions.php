@@ -2,10 +2,16 @@
 
 /**
  * Theme Functions
- * 
+ *
  * @package Aquata
  */
 
+
+if ( ! defined( 'AQUATA_DIR_PATH' ) ) {
+    define( 'AQUATA_DIR_PATH', untrailingslashit( get_template_directory() ) );
+}
+
+require_once AQUATA_DIR_PATH . '/inc/helpers/autoloader.php';
 
 function aquata_enqueue_scripts()
 {
